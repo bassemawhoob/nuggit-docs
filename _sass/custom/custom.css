@@ -1,0 +1,31 @@
+.site-header {
+  border: 0;
+}
+
+.site-title {
+  font-weight: 500;
+}
+
+.side-bar {
+  background: #F7F5F4;
+  border: 0;
+
+  .nav-list .nav-list-item {
+
+    .nav-list-link {
+      font-size: 1.1em;
+      padding-block: 0.4em;
+
+      &:hover,
+      &.active {
+        background: #FFFDFB;
+      }
+    }
+
+    .nav-list-expander {
+      align-items: center;
+      display: grid;
+      height: 36px;
+    }
+  }
+}
