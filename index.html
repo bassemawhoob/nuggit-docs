@@ -1,0 +1,28 @@
+---
+layout: landing
+title: "Nuggit: everything you care about, on one page"
+description: A dashboard that shows bookmarks, feeds, weather, markets and more on one page.
+nav_exclude: true
+---
+
+<header class="hero">
+  <p class="eyebrow">Your start page</p>
+  <h1>Everything you care about, on one page.</h1>
+  <p class="lead">Bookmarks, feeds, weather, markets and more, arranged the way you like.</p>
+  <a class="button" href="{{ '/docs/' | relative_url }}">Read the docs</a>
+</header>
+
+<section class="cards">
+  <div class="card"><h2>Widgets</h2><p>Bookmarks, feeds, weather, markets and more, each one a small block on your page.</p></div>
+  <div class="card"><h2>Pages and layouts</h2><p>Make a page for work and one for home, with one to three columns each.</p></div>
+  <div class="card"><h2>Drag and drop</h2><p>Move widgets between columns and positions. Remove them any time.</p></div>
+</section>
+
+<section class="widgets">
+  <p class="eyebrow">Widgets</p>
+  <h2>Pick what you need</h2>
+  <ul class="chips">
+    {% assign widgets = site.pages | where: "parent", "Widgets" | sort: "title" %}
+    {% for w in widgets %}<li><a href="{{ w.url | relative_url }}">{{ w.title }}</a></li>{% endfor %}
+  </ul>
+</section>
